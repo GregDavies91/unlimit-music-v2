@@ -12,7 +12,7 @@
       #crosshair { background:#222; }
       .menu-select { width:100%; max-width:170px; padding:6px 8px; border-radius:6px; background:#fff; color:#222; font-size:12px; }
     </style>
-    <script type="module" crossorigin src="./assets/index.js?v=20261128g"></script>
+    <script type="module" crossorigin src="./assets/index.js?v=20261128h"></script>
   </head>
   <body>
     <div id="app"></div>
@@ -21,7 +21,7 @@
       <div id="room-display">Not connected</div>
       <div class="peers" id="peers-list"></div>
       <div class="controls">
-        <kbd>WASD</kbd> move · <kbd>Mouse</kbd> look · <kbd>T</kbd> chat · <kbd>M</kbd> mute · <kbd>I</kbd> place object · <kbd>H</kbd> HUD · <kbd>L</kbd> menu
+        <kbd>WASD</kbd> move · <kbd>Mouse</kbd> look · <kbd>M</kbd> mute · <kbd>I</kbd> place object · <kbd>H</kbd> HUD · <kbd>L</kbd> settings
       </div>
       <canvas id="minimap" width="150" height="150"></canvas>
     </div>
@@ -31,15 +31,6 @@
     <div id="mic-indicator" class="muted"></div>
     <div id="crosshair"></div>
     <input type="file" id="audio-upload" accept="audio/*" style="display:none" />
-    
-    <div id="chat-container">
-      <div id="chat-history"></div>
-      <div id="chat-input-wrap">
-        <input id="chat-input" type="text" placeholder="Type a message..." maxlength="200" autocomplete="off" />
-      </div>
-    </div>
-    
-    <div id="chat-hint" style="display: none;"></div>
     
 
     
